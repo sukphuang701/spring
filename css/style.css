@@ -1,0 +1,52 @@
+.custom-heading1 {
+    font-size: 100px;
+    text-transform: uppercase;
+    color: #0cc0df;
+    line-height: 80px;
+
+    color: transparent;
+    background: linear-gradient(to left, #0A2342, #2CA58D);
+    -webkit-background-clip: text;
+    background-clip: text;
+
+}
+
+    .h2-hstyle {
+    font-size: 30px;
+    text-transform: lowercase;
+    color: #ff6d4d;
+}
+
+    .h2-tstyle {
+    font-size: 20px;
+    text-transform: lowercase;
+    color: #cb7562;
+}
+
+    body {
+        background-image: url('images/bg-square2.jpg');
+        background-size: 100% auto; /* ปรับขนาดความกว้างของภาพให้เท่ากับความกว้างของ body */
+        background-color: #b1c0c5; /* สีพื้นหลัง #b1c0c5 */
+        background-repeat: no-repeat;
+        background-position: top;
+        padding-left: 300px; 
+        padding-right: 300px;
+}
+
+    .profile-box { /* ชื่อตัวแปร */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px; 
+    font-size: 30px;
+    text-transform: lowercase;
+    color: #ff6d4d;
+}
+
+    .profile-box img { /* ใส่ img ต่อท้ายเพื่อบอกคำสั่งให้กับรูปภาพ ถ้าใส่ผิด รูปมันจะไม่ทำตามคำสั่งของโค๊ด เพราะมันหา "img" ไม่เจอ */
+    width: 500px; 
+    height: 500px; 
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 60px solid #ff6d4d;
+}

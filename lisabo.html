@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@600&display=swap');
+
+
+         body {
+        background-image: url('images/lisabo-table-ash-veneer-ikea_com.jpg');
+        background-size: 45% auto; /* ปรับขนาดความกว้างของภาพให้เท่ากับความกว้างของ body */
+        background-color: #f0eeec; /* สีพื้นหลัง #b1c0c5 */
+        background-repeat: no-repeat;
+        background-position: top right;
+        
+}
+
+.product-info {
+    margin-left: 160px;
+}
+
+.product-info h1,
+.product-info h2 {
+    font-family: 'Kanit', sans-serif;
+    font-weight: 600;          /* SemiBold */
+    line-height: 30px;         /* ระยะห่างระหว่างบรรทัด */
+}
+
+.product-info h1 {
+    font-size: 150px;
+}
+
+.product-info h2 {
+    font-size: 33px;
+}
+
+.product-details {
+    display: flex;             /* จัดวางเป็น 2 column */
+    gap: 40px;                 /* ระยะห่างระหว่าง column */
+    margin-left: 160px;        /* เยื้องจากขอบซ้ายของหน้าจอ */
+    margin-top: 300px;         /* ระยะห่างจากขอบบนของหน้าจอ */
+    grid-template-columns: 1fr 1fr;
+}
+
+.product-specs h3,
+.product-description h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.product-description p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+
+    </style>
+</head>
+<body>
+        <div class="product-info">
+                <h1>LISABO</h1>
+                <h2>Table, ash veneer </h2>
+        </div>
+
+        <div class="product-details">
+            <div>
+                    <h3>Price: $199.00 </h3> 
+                    <h3>Size: 78 3/4x29 1/2" </h3> 
+                    <h3>Color: Ash veneer </h3> 
+            </div>
+
+            <div>
+                    <h3> Product Information </h3>
+                    <p>
+                        The LISABO table is made of ash veneer, which gives it a natural and warm appearance.
+                        It is designed to be durable and easy to maintain, making it a perfect addition to your dining area.
+                    </p>
+            </div>
+        </div> 
+
+
+
+
+
+    
+</body>
+</html>
